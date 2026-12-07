@@ -1,0 +1,45 @@
+[gd_resource type="Theme" format=3 uid="uid://u4ph4fiel70u"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7lcis"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 0.36078432)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvrig"]
+content_margin_left = 5.0
+content_margin_right = 5.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_30042"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rr2wm"]
+bg_color = Color(0.15, 0.15, 0.15, 1)
+
+[resource]
+Button/styles/normal = SubResource("StyleBoxFlat_7lcis")
+Label/styles/normal = SubResource("StyleBoxFlat_kvrig")
+LineEdit/colors/font_placeholder_color = Color(0.875, 0.875, 0.875, 0.6)
+LineEdit/font_sizes/font_size = 25
+LineEdit/styles/normal = SubResource("StyleBoxFlat_30042")
+Panel/styles/panel = SubResource("StyleBoxFlat_rr2wm")

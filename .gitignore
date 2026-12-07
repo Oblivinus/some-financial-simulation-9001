@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+addon/
+
+exports/
+bin/
+
+export.cfg
+export_credentials.cfg
+.env
+
+jvm/
+
+# Gradle Ignore
+.gradle/
+build/
+
+*.log
+
+# IDE
+.idea/

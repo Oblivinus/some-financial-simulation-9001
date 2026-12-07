@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://ceyas1c4ubmb4"]
+
+[ext_resource type="Script" uid="uid://bfh5dh8ekijwg" path="res://src/main/kotlin/application/ui/LoginPage.kt" id="1_r6n0d"]
+[ext_resource type="Theme" uid="uid://u4ph4fiel70u" path="res://src/res/main_theme.tres" id="2_r6n0d"]
+[ext_resource type="Script" uid="uid://c8rkbi1qwogy5" path="res://src/main/kotlin/application/ui/components/PromptLabel.kt" id="3_r6n0d"]
+
+[node name="LoginPage" type="Control" unique_id=776309045 node_paths=PackedStringArray("user_field", "pass_field", "login_button", "signin_prompt")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r6n0d")
+user_field = NodePath("Bg/UserField")
+pass_field = NodePath("Bg/PassField")
+login_button = NodePath("Bg/LoginButton")
+signin_prompt = NodePath("Bg/SignInPrompt")
+
+[node name="Bg" type="Panel" parent="." unique_id=1007878775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_r6n0d")
+
+[node name="Title" type="Label" parent="Bg" unique_id=1392013188]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 42.0
+offset_bottom = 91.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 35
+text = "Vines Financial"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NameTitle" type="Label" parent="Bg" unique_id=218445578]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 26.0
+offset_top = 215.0
+offset_right = -23.0
+offset_bottom = 254.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 28
+text = "Username : "
+vertical_alignment = 1
+
+[node name="PassName" type="Label" parent="Bg" unique_id=1526981694]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 26.0
+offset_top = 360.0
+offset_right = -23.0
+offset_bottom = 399.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 28
+text = "Password : "
+vertical_alignment = 1
+
+[node name="UserField" type="LineEdit" parent="Bg" unique_id=1101476197]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 255.0
+offset_right = 625.0
+offset_bottom = 301.0
+placeholder_text = "Enter"
+
+[node name="PassField" type="LineEdit" parent="Bg" unique_id=1493489915]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 400.0
+offset_right = 625.0
+offset_bottom = 446.0
+placeholder_text = "Enter"
+secret = true
+
+[node name="SignInPrompt" type="RichTextLabel" parent="Bg" unique_id=572138412]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 636.0
+offset_bottom = 678.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 23
+theme_override_font_sizes/bold_font_size = 23
+theme_override_font_sizes/bold_italics_font_size = 23
+theme_override_font_sizes/italics_font_size = 23
+theme_override_font_sizes/mono_font_size = 23
+bbcode_enabled = true
+text = "Don't Have Account? [url=click][color=#26bdf0]Sign in![/color][/url]
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_r6n0d")
+
+[node name="LoginButton" type="Button" parent="Bg" unique_id=1759883511]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -48.0
+offset_right = 150.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_font_sizes/font_size = 25
+text = "Log in"

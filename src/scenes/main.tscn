@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dvfp8lxsb6btr"]
+
+[ext_resource type="Script" uid="uid://ddxu5ar5rmauy" path="res://src/main/kotlin/application/core/Main.kt" id="1_rr2wm"]
+[ext_resource type="PackedScene" uid="uid://o68xou4wdiql" path="res://src/scenes/main_page.tscn" id="2_rr2wm"]
+[ext_resource type="PackedScene" uid="uid://ceyas1c4ubmb4" path="res://src/scenes/login_page.tscn" id="3_32aa5"]
+[ext_resource type="PackedScene" uid="uid://dxxj4ji2ysfrn" path="res://src/scenes/signin_page.tscn" id="4_5dlwx"]
+
+[node name="Main" type="Node" unique_id=91945378 node_paths=PackedStringArray("main_page", "login_page", "signin_page")]
+script = ExtResource("1_rr2wm")
+main_page = NodePath("MainPage")
+login_page = NodePath("LoginPage")
+signin_page = NodePath("SigninPage")
+
+[node name="MainPage" parent="." unique_id=776309045 instance=ExtResource("2_rr2wm")]
+visible = false
+
+[node name="LoginPage" parent="." unique_id=1293056692 instance=ExtResource("3_32aa5")]
+
+[node name="SigninPage" parent="." unique_id=935400859 instance=ExtResource("4_5dlwx")]
+visible = false

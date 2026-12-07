@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://o68xou4wdiql"]
+
+[ext_resource type="Script" uid="uid://5b5qdic22x1k" path="res://src/main/kotlin/application/ui/MainPage.kt" id="1_csqu0"]
+[ext_resource type="Theme" uid="uid://u4ph4fiel70u" path="res://src/res/main_theme.tres" id="2_t301t"]
+
+[node name="MainPage" type="Control" unique_id=776309045 node_paths=PackedStringArray("greeting_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_csqu0")
+greeting_label = NodePath("Bg/Greeting")
+
+[node name="Bg" type="Panel" parent="." unique_id=1007878775]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_t301t")
+
+[node name="Title" type="Label" parent="Bg" unique_id=1392013188]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 42.0
+offset_bottom = 91.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 35
+text = "Vines Financial"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Greeting" type="Label" parent="Bg" unique_id=218445578]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 26.0
+offset_top = 125.0
+offset_right = -23.0
+offset_bottom = 164.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 28
+text = "Hello, USER"
+vertical_alignment = 1
